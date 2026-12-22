@@ -12,7 +12,3 @@ Descente en longboard sur une route côtière au soleil couchant, puis dans un c
 3. Ouvrir http://localhost:8000
 
 Commandes : ← → pour diriger, ↑ pour se replier, espace pour glisser, R pour recommencer, C pour filmer une vidéo, H pour masquer l'interface.
-
-## Fichier manquant
-
-Tout est là pour la route côtière : elle est jouable. Il manque seulement `assets-canyon/world_2.png`, les données 3D du décor du canyon. Sans lui, la route du canyon ne se charge pas.

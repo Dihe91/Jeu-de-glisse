@@ -13,13 +13,6 @@ Descente en longboard sur une route côtière au soleil couchant, puis dans un c
 
 Commandes : ← → pour diriger, ↑ pour se replier, espace pour glisser, R pour recommencer, C pour filmer une vidéo, H pour masquer l'interface.
 
-## Fichiers manquants
+## Fichier manquant
 
-Ce dépôt contient tout le code, toutes les données JSON, toutes les textures et tous les sons. **Il manque 6 fichiers de plus de 4 Mo (données 3D du personnage et du décor), sans lesquels le jeu ne se lance pas.** Ils doivent être ajoutés à leur emplacement exact :
-
-- `assets/rider_0.png`
-- `assets/rider_1.png`
-- `assets/rider_2.png`
-- `assets/world_1.png`
-- `assets/world_2.png`
-- `assets-canyon/world_2.png`
+Tout est là pour la route côtière : elle est jouable. Il manque seulement `assets-canyon/world_2.png`, les données 3D du décor du canyon. Sans lui, la route du canyon ne se charge pas.
